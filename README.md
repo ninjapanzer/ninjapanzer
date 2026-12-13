@@ -14,6 +14,10 @@ Its all wild sounding and I promise I am not crazy. I just love having a great e
 Right now I work as a Principal Software Engineer at [8th Light](https://github.com/8thlight) with some pretty big clients, to evolve their businesses and enhance their developers. I have a dream of being a scientist though pushing the envelope of thought with others. Hence I tend to live a bit of a fiction one that I create around me in which I am living in the current problem and solving the next we arn't looking at yet. Don't get me wrong its not an arrogance thing that "they can't see the things I see" or something like that. It's just keeping a little ahead, I am trying to master tradeoffs. Its a good practice as I bounce back and forth between IC and Architect roles. I think we learn best by doing and making mistakes, being a little wild helps me make mistakes and identify boundry flaws in my thinking. Yes, I can go fast if I act in the prescribed way but I will go faster if I can develop a deep understanding of my space. I know this takes time but it allows me to make those around me faster.
 
 ### 🔭 I’m currently working on ...
-A deep dive into the technologies that make up the internet and rebuilding bad versions one at a time.
+Tools Tools Tools
+- Burl: [developmeh/burl](https://github.com/developmeh/burl) [~ninjapanzer/burl](https://git.sr.ht/~ninjapanzer/burl)
+- Kwik-e-mart: [~ninjapanzer/kwike](https://git.sr.ht/~ninjapanzer/kwike)
+- Clay-cr: [~ninjapanzer/clay-cr](https://git.sr.ht/~ninjapanzer/clay-cr)
+
 ### 👯 I’m looking to collaborate on ...
 Improving trust and content reliability and accessibility on the internet
