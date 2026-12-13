@@ -15,3 +15,5 @@ Right now I work as a Principal Software Engineer at [8th Light](https://github.
 A deep dive into the technologies that make up the internet and rebuilding bad versions one at a time.
 ### 👯 I’m looking to collaborate on ...
 Improving trust and content reliability and accessibility on the internet
+
+[![ninjapanzer on GitRanks: contrib rank #140,973 · top 5%](https://gitranks.com/badge/user/ninjapanzer/rank.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/ninjapanzer)
