@@ -1,5 +1,7 @@
 ## About Me 👋
 
+[![ninjapanzer on GitRanks: contrib rank #140,973 · top 5%](https://gitranks.com/badge/user/ninjapanzer/rank.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/ninjapanzer)
+
 I have been a developer for quite a long time now and having seen many seasons of technology change has made me a bit jaded. But I still can't get enough of building software. It's a form of art to me, and there is an experiental part of learning that brings me joy. Building a product is fine but I am here to explain why a product exists and how it works, can be expanded, and maintained.
 
 Currently I am moving backwards, away from apps and building platforms, towards the core of what connects us. Maybe this is a little overload from the velocity of social media and AI slop of late but, this is the evolution of the platform we have. I don't expect to change anything but I do think I can influence what comes next, hopefully for the better. See I imagine a world where trust of what I am reading or viewing is deeper than if the domain has an SSL certificate but being able to identify the sources of that content and if it has been changed. I think an anonymous internet is a bit foolish, but that doesn't mean my personal identity needs to be directly connected to my online identity. I can have many personas or just one as the situation demands.
@@ -15,5 +17,3 @@ Right now I work as a Principal Software Engineer at [8th Light](https://github.
 A deep dive into the technologies that make up the internet and rebuilding bad versions one at a time.
 ### 👯 I’m looking to collaborate on ...
 Improving trust and content reliability and accessibility on the internet
-
-[![ninjapanzer on GitRanks: contrib rank #140,973 · top 5%](https://gitranks.com/badge/user/ninjapanzer/rank.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/ninjapanzer)
